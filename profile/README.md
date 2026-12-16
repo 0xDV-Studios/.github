@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/0xDV-Studios/.github/blob/main/profile/logo.png" alt="0xDV Studios Logo" width="200"/>
+  <img src="https://github.com/0xDV-Studios/.github/blob/main/profile/logo.png" alt="0xDV Studios Logo"/>
 </p>
 
 <h1 align="center">0xDV Studios</h1>
@@ -71,8 +71,6 @@ We believe in:
 | **Del** | Module System, UI, Game Design | [@DE1-dev](https://github.com/DE1-dev) |
 | **VP0snee4c** | Level Generation, Enemies, Art | [@frigidy](https://github.com/frigidy) |
 
-*We are students of "Computer Systems and Complexes" (КСК-21), but we don't let that stop us from making games.*
-
 ---
 
 ## 🤖 AI-Powered Development
@@ -92,8 +90,7 @@ Our workflow is unique: we use AI agents (via Opencode and MCP plugins) as activ
 Join our chaos and follow the development:
 
 - **GitHub:** [github.com/0xDV-Studios](https://github.com/0xDV-Studios)
-- **Discord:** [discord.gg/0xdv](https://discord.gg/0xdv) *(placeholder)*
-- **Itch.io:** [0xdv-studios.itch.io](https://0xdv-studios.itch.io) *(coming soon)*
+- **Itch.io:** [0xdv-studios.itch.io](https://0xdv-studios.itch.io)
 
 ---
 
